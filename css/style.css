@@ -1,0 +1,79 @@
+/* Espaço para estilização*/
+/*Criação do card na página*/
+
+/* Reset CSS básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  line-height: 1;
+  font-family: sans-serif;
+}
+
+ol, ul {
+  list-style: none;
+}
+
+img, video {
+    max-width: 100%;
+    width: auto;
+}
+
+/* 2. Espaço utilizado para criar nosso card */
+
+body {
+  font-family: 'Georgia', serif; /*Uma fonte um pouco mais elegante para receitas */
+  background-color: #f5f5f5;     /*Um tom suave de cinza para o fundo */
+  color: #000;                   /*Cor de texto escura para boa legibilidade */
+
+  display: flex;                /*Usando Flexbox para centralizar o card */
+  justify-content: center;     /*Centraliza horizontalmente */
+  align-items: center;         /*Centraliza verticalmente */
+  min-height: 100vh;           /*Garante que o corpo ocupe a altura total da viewport */
+  margin: 0;
+
+}
+
+/* 3. Estilizar o card da receita */
+
+.recipe-card {
+  width: 350px;                  /*Largura fixa para o card */
+  background-color: #fff;       /*Fundo branco para o card */
+  border-radius: 15px;          /*Bordas arredondadas em 15 px*/
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1); /*Sombra suave para dar profundidade */
+  overflow: hidden; /*Garante que o conteúdo não ultrapasse as bordas*/
+}
+
+/* 4, Estilizar a imagem da receita*/
+
+.recipe-image {
+    width: 100%; /*Para que a imagem oculpe toda a largura do card*/
+    display: block;      /*Remove o espaço embaixo da imagem */
+}
+
+/* 5. Estilizar o conteúdo da receita (título, ingredientes, instruções) */
+.recipe-content {
+  padding: 25px;       /*Espaçamento interno para o conteúdo */
+}
+
+.recipe-title {
+  font-size: 1.8em;         /*Tamanho maior para o título */
+  margin-bottom: 15px;     /*Espaço abaixo do título */
+  color: #09b43cfe;          /*Um verde vibrante para o título */
+  text-align: center;      /*Centraliza o título */
+}
+
+/* 7. Estilizar a seção de descrição */
+.recipe-description {
+  font-size: 1rem;           /*Tamanho padrão para o texto */
+  line-height: 1.6;          /*Espaçamento entre linhas para melhor legibilidade */
+  color: rgb(91, 88, 85);   /*Cor para o texto*/
+  margin-bottom: 20px;       /*Espaçamento abaixo da descrição */
+}
